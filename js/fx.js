@@ -4,7 +4,7 @@ var cd=document.getElementById('cd');
 if(cd){var t=Date.UTC(2026,11,17,4,0,0)-Date.now(),d=Math.ceil(t/864e5);
  if(d>1){cd.textContent='עוד '+d+' ימים';cd.hidden=false}
  else if(d===1){cd.textContent='מחר טסים';cd.hidden=false}
- else if(Date.now()<Date.UTC(2026,11,23,18,0,0)){cd.textContent='הטיול התחיל';cd.hidden=false}}
+ else if(Date.now()<Date.UTC(2026,11,22,18,0,0)){cd.textContent='הטיול התחיל';cd.hidden=false}}
 /* snow */
 var cv=document.getElementById('snow');
 if(cv&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
